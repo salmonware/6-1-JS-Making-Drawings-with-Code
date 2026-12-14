@@ -11,9 +11,15 @@ void draw(){
   strokeWeight(3);
   
   //💡⬇️⬇️⬇️💡 Your Code For This Unit Goes Here
-  ellipse(50,50,100,80);
-  
-
+  ellipse(200,80,mouseY,mouseY);
+  ellipse(200,190,120,120);  
+  ellipse(200,330,150,150);  
+  ellipse(mouseX, mouseY, 1, 1000, mouseX, mouseY, mouseX,);
+  fill(255,255,255,0);
+  strokeWeight(3);
+  fillR = mouseX;
+  fillG = mouseY;
+  fillB = mouseX;
 }
 
 //🟡Extra FUN Features Ms. Hall Added
